@@ -1,0 +1,89 @@
+/* Reset basic styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Chat container */
+.chat-container {
+    background: #fff;
+    width: 400px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* Messages area */
+.chat-messages {
+    flex: 1;
+    padding: 16px;
+    overflow-y: auto;
+    background: #f7f8fc;
+}
+
+.chat-messages div {
+    margin: 8px 0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    max-width: 75%;
+    line-height: 1.4;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Differentiate user vs other messages (for now all are "other") */
+.chat-messages div {
+    background: #e3e6f9;
+    align-self: flex-start;
+}
+
+/* Input area */
+.chat-input {
+    display: flex;
+    border-top: 1px solid #ddd;
+    padding: 12px;
+    background: #fff;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.chat-input input:focus {
+    border-color: #4e54c8;
+}
+
+.chat-input button {
+    margin-left: 10px;
+    padding: 10px 16px;
+    background: #4e54c8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.chat-input button:hover {
+    background: #3c40a1;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
